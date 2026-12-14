@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ILUSTRAX · Web en obras</title>
+<meta name="description" content="Apps Android sencillas, sin anuncios y con tus datos bajo tu control.">
+<link rel="icon" href="img/apps/motorx.png">
+<style>
+:root { --tinta: #141a33; --gris: #5b6280; --borde: #e3e7f1; --azul: #2f6bff;
+  --grad: linear-gradient(100deg, #ff9a1f 0%, #ff3d7f 35%, #9b3dff 68%, #2f7bff 100%); }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; color: var(--tinta);
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 17px; line-height: 1.6;
+  background: #fff; }
+a { color: var(--azul); text-decoration: none; }
+.idiomas { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; padding: 18px 16px 0; }
+.idiomas button { font: inherit; font-size: 13px; font-weight: 700; color: var(--gris); background: #fff; border: 1.5px solid var(--borde);
+  border-radius: 999px; padding: 4px 11px; cursor: pointer; }
+.idiomas button.on { color: #fff; background: var(--tinta); border-color: var(--tinta); }
+main { flex: 1; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 48px 20px 40px; }
+.logo { height: 54px; width: auto; }
+.aviso { display: inline-flex; align-items: center; gap: 8px; margin-top: 34px; padding: 7px 16px; border-radius: 999px;
+  font-weight: 700; font-size: 15px; color: #fff; background: var(--grad); }
+.aviso svg { width: 20px; height: 20px; }
+h1 { font-size: clamp(30px, 5vw, 48px); line-height: 1.15; margin: 22px 0 12px; max-width: 760px; }
+.lema { color: var(--gris); font-size: 19px; margin: 0 0 6px; max-width: 640px; }
+.pronto { font-weight: 700; margin: 0; }
+.apps { display: grid; grid-template-columns: repeat(5, 96px); gap: 22px 18px; margin: 44px 0 40px; }
+.app img { width: 64px; height: 64px; border-radius: 16px; margin: 0 auto 6px; display: block; box-shadow: 0 6px 18px rgba(20,26,51,.12); }
+.app span { font-size: 13px; font-weight: 600; line-height: 1.25; display: block; }
+.contacto { margin: 0; }
+.contacto a { font-weight: 700; font-size: 19px; }
+.redes { display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: center; margin-top: 22px; color: var(--gris); font-size: 15px; }
+footer { border-top: 1px solid var(--borde); padding: 18px 20px 24px; text-align: center; color: var(--gris); font-size: 13px; background: #fff; }
+footer p { margin: 2px 0; }
+@media (max-width: 560px) {
+  main { padding-top: 34px; }
+  .apps { grid-template-columns: repeat(5, 1fr); gap: 18px 6px; width: 100%; max-width: 380px; }
+  .app img { width: 52px; height: 52px; border-radius: 13px; }
+  .app span { font-size: 11.5px; }
+}
+</style>
+</head>
+<body>
+<nav class="idiomas" aria-label="Idioma"><button type="button" data-l="es" title="Español">ES</button><button type="button" data-l="ca" title="Català">CA</button><button type="button" data-l="gl" title="Galego">GL</button><button type="button" data-l="eu" title="Euskara">EU</button><button type="button" data-l="en" title="English">EN</button><button type="button" data-l="fr" title="Français">FR</button><button type="button" data-l="pt" title="Português">PT</button><button type="button" data-l="it" title="Italiano">IT</button><button type="button" data-l="de" title="Deutsch">DE</button></nav>
+<main>
+  <img class="logo" src="img/ilustrax.png" alt="ilustraX">
+  <div class="aviso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20M5 20l3.5-12h7L19 20M7.3 12h9.4M6.1 16h11.8M10 4h4l.5 4h-5z"/></svg><span data-t="obras">Web en obras</span></div>
+  <h1 data-t="h1">Estamos preparando nuestra nueva web</h1>
+  <p class="lema" data-t="lema">Apps Android sencillas, sin anuncios y con tus datos bajo tu control.</p>
+  <p class="pronto" data-t="pronto">Nuestras apps llegarán a Google Play a principios de 2027.</p>
+  <div class="apps"><div class="app"><img src="img/apps/motorx.png" alt=""><span>MotorX</span></div><div class="app"><img src="img/apps/mascotax.png" alt=""><span>MascotaX</span></div><div class="app"><img src="img/apps/gastospersonales.png" alt=""><span>Gastos Personales</span></div><div class="app"><img src="img/apps/tareax.png" alt=""><span>TareaX</span></div><div class="app"><img src="img/apps/fichax.png" alt=""><span>FichaX</span></div><div class="app"><img src="img/apps/clavex.png" alt=""><span>ClaveX</span></div><div class="app"><img src="img/apps/obracalc.png" alt=""><span>ObraCalc</span></div><div class="app"><img src="img/apps/multicalculadora.png" alt=""><span>Multi-Calculadora</span></div><div class="app"><img src="img/apps/contactossenior.png" alt=""><span>Contactos Senior</span></div><div class="app"><img src="img/apps/midiario.png" alt=""><span>Mi Diario</span></div></div>
+  <p class="contacto"><span data-t="escribe">¿Quieres saber más? Escríbenos:</span><br><a href="mailto:info@ilustrax.com">info@ilustrax.com</a></p>
+  <div class="redes"><span><span data-t="siguenos">Síguenos</span>:</span>
+    <a href="https://www.instagram.com/ilustrax.studio/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.facebook.com/ilustrax.studio" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://www.youtube.com/@ilustrax.studio" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://www.pinterest.com/ilustraxStudio/" target="_blank" rel="noopener">Pinterest</a>
+  </div>
+</main>
+<footer>
+  <p><span data-t="titular">Titular</span>: Ruth E. Palacios Palacios · NIF 44896914V · Calle del Dr. Rodríguez de la Fuente, 42 · 46019 Valencia (España) · <a href="mailto:info@ilustrax.com">info@ilustrax.com</a></p>
+  <p><span data-t="cookies">Esta página no usa cookies.</span> <span data-t="copy">© 2027 ILUSTRAX · Android y Google Play son marcas de Google LLC.</span></p>
+</footer>
+<script>
+var T = {"es": {"obras": "Web en obras", "h1": "Estamos preparando nuestra nueva web", "pronto": "Nuestras apps llegarán a Google Play a principios de 2027.", "escribe": "¿Quieres saber más? Escríbenos:", "cookies": "Esta página no usa cookies.", "titular": "Titular", "lema": "Apps Android sencillas, sin anuncios y con tus datos bajo tu control.", "siguenos": "Síguenos", "copy": "© 2027 ILUSTRAX · Android y Google Play son marcas de Google LLC.", "nombre": "Español"}, "ca": {"obras": "Web en obres", "h1": "Estem preparant la nostra nova web", "pronto": "Les nostres apps arribaran a Google Play a principis de 2027.", "escribe": "Vols saber-ne més? Escriu-nos:", "cookies": "Aquesta pàgina no fa servir galetes.", "titular": "Titular", "lema": "Apps Android senzilles, sense anuncis i amb les teves dades sota el teu control.", "siguenos": "Segueix-nos", "copy": "© 2027 ILUSTRAX · Android i Google Play són marques de Google LLC.", "nombre": "Català"}, "gl": {"obras": "Web en obras", "h1": "Estamos a preparar a nosa nova web", "pronto": "As nosas apps chegarán a Google Play a principios de 2027.", "escribe": "Queres saber máis? Escríbenos:", "cookies": "Esta páxina non usa cookies.", "titular": "Titular", "lema": "Apps Android sinxelas, sen anuncios e cos teus datos baixo o teu control.", "siguenos": "Síguenos", "copy": "© 2027 ILUSTRAX · Android e Google Play son marcas de Google LLC.", "nombre": "Galego"}, "eu": {"obras": "Webgunea lanean", "h1": "Gure webgune berria prestatzen ari gara", "pronto": "Gure aplikazioak 2027 hasieran iritsiko dira Google Playra.", "escribe": "Gehiago jakin nahi duzu? Idatz iezaguzu:", "cookies": "Orri honek ez du cookierik erabiltzen.", "titular": "Titularra", "lema": "Android aplikazio errazak, iragarkirik gabe eta zure datuak zure kontrolpean.", "siguenos": "Jarrai gaitzazu", "copy": "© 2027 ILUSTRAX · Android eta Google Play Google LLCren markak dira.", "nombre": "Euskara"}, "en": {"obras": "Website under construction", "h1": "We're preparing our new website", "pronto": "Our apps arrive on Google Play in early 2027.", "escribe": "Want to know more? Write to us:", "cookies": "This page uses no cookies.", "titular": "Owner", "lema": "Simple Android apps, with no ads and your data under your control.", "siguenos": "Follow us", "copy": "© 2027 ILUSTRAX · Android and Google Play are trademarks of Google LLC.", "nombre": "English"}, "fr": {"obras": "Site en construction", "h1": "Nous préparons notre nouveau site", "pronto": "Nos applications arrivent sur Google Play début 2027.", "escribe": "Vous voulez en savoir plus ? Écrivez-nous :", "cookies": "Cette page n'utilise pas de cookies.", "titular": "Titulaire", "lema": "Des applis Android simples, sans publicité, avec vos données sous votre contrôle.", "siguenos": "Suivez-nous", "copy": "© 2027 ILUSTRAX · Android et Google Play sont des marques de Google LLC.", "nombre": "Français"}, "pt": {"obras": "Site em construção", "h1": "Estamos a preparar o nosso novo site", "pronto": "As nossas apps chegam ao Google Play no início de 2027.", "escribe": "Quer saber mais? Escreva-nos:", "cookies": "Esta página não usa cookies.", "titular": "Titular", "lema": "Apps Android simples, sem anúncios e com os seus dados sob o seu controlo.", "siguenos": "Siga-nos", "copy": "© 2027 ILUSTRAX · Android e Google Play são marcas da Google LLC.", "nombre": "Português"}, "it": {"obras": "Sito in costruzione", "h1": "Stiamo preparando il nostro nuovo sito", "pronto": "Le nostre app arriveranno su Google Play all'inizio del 2027.", "escribe": "Vuoi saperne di più? Scrivici:", "cookies": "Questa pagina non usa cookie.", "titular": "Titolare", "lema": "App Android semplici, senza pubblicità e con i tuoi dati sotto il tuo controllo.", "siguenos": "Seguici", "copy": "© 2027 ILUSTRAX · Android e Google Play sono marchi di Google LLC.", "nombre": "Italiano"}, "de": {"obras": "Website im Aufbau", "h1": "Wir bereiten unsere neue Website vor", "pronto": "Unsere Apps kommen Anfang 2027 zu Google Play.", "escribe": "Möchten Sie mehr erfahren? Schreiben Sie uns:", "cookies": "Diese Seite verwendet keine Cookies.", "titular": "Inhaberin", "lema": "Einfache Android-Apps, ohne Werbung und mit Ihren Daten unter Ihrer Kontrolle.", "siguenos": "Folgen Sie uns", "copy": "© 2027 ILUSTRAX · Android und Google Play sind Marken von Google LLC.", "nombre": "Deutsch"}};
+function poner(l) {
+  if (!T[l]) l = 'es';
+  document.documentElement.lang = l;
+  document.title = 'ILUSTRAX · ' + T[l].obras;
+  var n = document.querySelectorAll('[data-t]');
+  for (var i = 0; i < n.length; i++) n[i].textContent = T[l][n[i].getAttribute('data-t')];
+  var b = document.querySelectorAll('.idiomas button');
+  for (var j = 0; j < b.length; j++) b[j].className = b[j].getAttribute('data-l') == l ? 'on' : '';
+}
+var ini = 'es', p = (navigator.languages || [navigator.language || 'es']);
+for (var k = 0; k < p.length; k++) { var c = String(p[k]).slice(0, 2).toLowerCase(); if (T[c]) { ini = c; break; } }
+var q = location.search.match(/[?&]l=([a-z]{2})/); if (q && T[q[1]]) ini = q[1];
+poner(ini);
+document.querySelector('.idiomas').addEventListener('click', function (ev) { var l = ev.target.getAttribute('data-l'); if (l) poner(l); });
+</script>
+</body>
+</html>
